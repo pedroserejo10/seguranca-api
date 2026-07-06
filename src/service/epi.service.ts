@@ -21,7 +21,7 @@ export class AppService {
 
     }
 
-    getEpiById(id: number) {
+    getEpiById(id: number): any {
         return this.repository.findById(id);
     }
     create(epi: any) { return this.repository.create(epi); }
